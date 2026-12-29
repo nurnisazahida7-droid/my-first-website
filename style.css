@@ -1,0 +1,290 @@
+@import url('https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:wght@500;600&family=Poppins:wght@300;400;500;600&display=swap');
+
+/* GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #59464b;
+    min-height: 100vh;
+
+    background-image:
+        linear-gradient(rgba(255, 220, 230, 0.55),
+                        rgba(255, 220, 230, 0.55)),
+        url('background.jpeg');
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+
+/* NAVIGATION */
+
+.navbar {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center;
+    gap: 35px !important;
+    flex-wrap: nowrap;
+    padding: 20px !important;
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(10px);
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #9b6575;
+    font-size: 14px;
+    font-weight: 500;
+    margin: 0 !important;
+    padding: 0 !important;
+    white-space: nowrap;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #d18ca2;
+}
+
+/* HEADINGS */
+
+.signature {
+    font-family: 'Allura', cursive;
+    font-size: 65px;
+    color: #a66d7f;
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: normal;
+}
+
+h2 {
+    font-family: 'Cormorant Garamond', serif;
+    color: #a66d7f;
+    margin-bottom: 12px;
+}
+
+/* CONTENT BOX */
+
+.content-box {
+    background: rgba(255, 255, 255, 0.82);
+    backdrop-filter: blur(12px);
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(120, 70, 85, 0.12);
+    margin-bottom: 25px;
+}
+
+.content-box p {
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.content-box ul {
+    padding-left: 25px;
+    margin-bottom: 25px;
+    line-height: 2;
+}
+
+/* HOME PAGE */
+
+.home-container {
+    max-width: 850px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+.text-center {
+    text-align: center;
+}
+
+/* CAT IMAGE */
+
+.cat-image {
+    width: 200px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 12px;
+    display: block;
+    margin: 15px auto;
+}
+
+/* GOOGLE BUTTON */
+
+.google-button {
+    display: inline-block;
+    background-color: #c58b9c;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.google-button:hover {
+    background-color: #a66d7f;
+}
+
+/* PROFILE PAGE */
+
+.profile-container {
+    max-width: 850px;
+    margin: 45px auto;
+    padding: 20px;
+}
+
+/* SKILLS LIST */
+
+.skills-list {
+    padding-left: 25px;
+    line-height: 2;
+    margin-bottom: 35px;
+}
+
+/* SKILLS TABLE */
+
+.skills-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.skills-table th,
+.skills-table td {
+    border: 1px solid #e4c5cf;
+    padding: 13px;
+    text-align: left;
+}
+
+/* BOOTSTRAP CARDS */
+
+.cards-container {
+    max-width: 1100px;
+    margin: 45px auto;
+    padding: 20px;
+}
+
+.card {
+    border: none;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(120, 70, 85, 0.12);
+    transition: 0.3s ease;
+}
+
+.card-img-top {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.card-body {
+    padding: 22px;
+}
+
+.card-title {
+    font-family: 'Cormorant Garamond', serif;
+    color: #a66d7f;
+}
+
+.card-text {
+    color: #59464b;
+}
+
+/* THREE DIFFERENT CARD COLOURS */
+
+.card-one {
+    background-color: #f8e4e8;
+}
+
+.card-two {
+    background-color: #efd4da;
+}
+
+.card-three {
+    background-color: #f5dce3;
+}
+
+/* CARD HOVER */
+
+.card-one:hover {
+    background-color: #fceff2 !important;
+}
+
+.card-two:hover {
+    background-color: #f8e9ed !important;
+}
+
+.card-three:hover {
+    background-color: #fceef2 !important;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+}
+
+.card:hover .card-title {
+    color: #a66d7f;
+}
+
+.card:hover .card-text {
+    color: #59464b;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #9b6575;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        gap: 18px !important;
+        padding: 15px !important;
+    }
+
+    .navbar a {
+        font-size: 12px;
+    }
+
+    .signature {
+        font-size: 48px;
+    }
+
+    .content-box {
+        padding: 22px;
+    }
+
+    .cards-container {
+        padding: 15px;
+    }
+}
+
+@media (max-width: 320px) {
+
+    table {
+        width: 100%;
+        font-size: 10px;
+        table-layout: fixed;
+    }
+
+    th, td {
+        padding: 6px 3px;
+        overflow-wrap: break-word;
+    }
+
+    .content-box {
+        padding: 15px;
+    }
+}
