@@ -1,4 +1,5 @@
-@import url('https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:wght@500;600&family=Poppins:wght@300;400;500;600&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap');
 
 /* GENERAL */
 
@@ -13,13 +14,11 @@ body {
     color: #59464b;
     min-height: 100vh;
 
-    background-image:
-        linear-gradient(rgba(255, 220, 230, 0.55),
-                        rgba(255, 220, 230, 0.55)),
-        url('background.jpeg');
+    background:
+        radial-gradient(circle at 10% 10%, rgba(255,255,255,0.9), transparent 30%),
+        radial-gradient(circle at 90% 80%, rgba(255,218,230,0.7), transparent 35%),
+        linear-gradient(135deg, #fff7f5, #f9e5e9, #fff4ef);
 
-    background-size: cover;
-    background-position: center;
     background-attachment: fixed;
     background-repeat: no-repeat;
 }
@@ -32,57 +31,75 @@ body {
     align-items: center;
     gap: 35px !important;
     flex-wrap: nowrap;
-    padding: 20px !important;
-    background: rgba(255, 255, 255, 0.75);
-    backdrop-filter: blur(10px);
+    padding: 22px !important;
+
+    background: rgba(255,255,255,0.8);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid #f1dce2;
+    box-shadow: 0 4px 18px rgba(150,100,115,0.06);
 }
 
 .navbar a {
     text-decoration: none;
-    color: #9b6575;
+    color: #956577;
     font-size: 14px;
     font-weight: 500;
     margin: 0 !important;
     padding: 0 !important;
     white-space: nowrap;
-    transition: 0.3s;
+    transition: 0.3s ease;
 }
 
 .navbar a:hover {
     color: #d18ca2;
+    transform: translateY(-2px);
 }
 
 /* HEADINGS */
 
 .signature {
     font-family: 'Allura', cursive;
-    font-size: 65px;
+    font-size: 68px;
     color: #a66d7f;
     text-align: center;
-    margin-bottom: 20px;
+    margin-bottom: 25px;
     font-weight: normal;
 }
 
 h2 {
     font-family: 'Cormorant Garamond', serif;
+    font-size: 30px;
     color: #a66d7f;
-    margin-bottom: 12px;
+    margin-bottom: 15px;
 }
 
 /* CONTENT BOX */
 
 .content-box {
-    background: rgba(255, 255, 255, 0.82);
+    background: rgba(255,255,255,0.78);
     backdrop-filter: blur(12px);
-    padding: 35px;
-    border-radius: 20px;
-    box-shadow: 0 8px 25px rgba(120, 70, 85, 0.12);
-    margin-bottom: 25px;
+    padding: 40px;
+    border: 1px solid rgba(255,255,255,0.9);
+    border-radius: 22px;
+    box-shadow: 0 10px 30px rgba(150,100,115,0.10);
+    margin-bottom: 28px;
 }
 
 .content-box p {
-    line-height: 1.8;
+    line-height: 1.9;
     margin-bottom: 25px;
+}
+
+/* HOME PAGE */
+
+.home-container {
+    max-width: 850px;
+    margin: 55px auto;
+    padding: 20px;
+}
+
+.text-center {
+    text-align: center;
 }
 
 .content-box ul {
@@ -91,50 +108,41 @@ h2 {
     line-height: 2;
 }
 
-/* HOME PAGE */
-
-.home-container {
-    max-width: 850px;
-    margin: 50px auto;
-    padding: 20px;
-}
-
-.text-center {
-    text-align: center;
-}
-
 /* CAT IMAGE */
 
 .cat-image {
     width: 200px;
     height: 300px;
     object-fit: cover;
-    border-radius: 12px;
+    border-radius: 16px;
     display: block;
-    margin: 15px auto;
+    margin: 20px auto;
+    box-shadow: 0 8px 20px rgba(150,100,115,0.15);
 }
 
 /* GOOGLE BUTTON */
 
 .google-button {
     display: inline-block;
-    background-color: #c58b9c;
+    background: #bd8295;
     color: white;
     text-decoration: none;
-    padding: 12px 25px;
-    border-radius: 25px;
-    transition: 0.3s;
+    padding: 12px 28px;
+    border-radius: 30px;
+    transition: 0.3s ease;
+    box-shadow: 0 5px 15px rgba(150,100,115,0.15);
 }
 
 .google-button:hover {
-    background-color: #a66d7f;
+    background: #986477;
+    transform: translateY(-3px);
 }
 
 /* PROFILE PAGE */
 
 .profile-container {
     max-width: 850px;
-    margin: 45px auto;
+    margin: 50px auto;
     padding: 20px;
 }
 
@@ -142,8 +150,8 @@ h2 {
 
 .skills-list {
     padding-left: 25px;
-    line-height: 2;
-    margin-bottom: 35px;
+    line-height: 2.2;
+    margin-bottom: 38px;
 }
 
 /* SKILLS TABLE */
@@ -151,30 +159,40 @@ h2 {
 .skills-table {
     width: 100%;
     border-collapse: collapse;
-    margin-top: 15px;
+    margin-top: 18px;
+    background: rgba(255,255,255,0.65);
 }
 
 .skills-table th,
 .skills-table td {
-    border: 1px solid #e4c5cf;
-    padding: 13px;
+    border: 1px solid #e8cbd5;
+    padding: 14px;
     text-align: left;
+}
+
+.skills-table th {
+    background: #f2dce3;
+    color: #89596b;
+}
+
+.skills-table tr:hover {
+    background: #fff0f3;
 }
 
 /* BOOTSTRAP CARDS */
 
 .cards-container {
     max-width: 1100px;
-    margin: 45px auto;
+    margin: 50px auto;
     padding: 20px;
 }
 
 .card {
-    border: none;
-    border-radius: 18px;
+    border: 1px solid rgba(255,255,255,0.8);
+    border-radius: 20px;
     overflow: hidden;
-    box-shadow: 0 8px 25px rgba(120, 70, 85, 0.12);
-    transition: 0.3s ease;
+    box-shadow: 0 8px 25px rgba(120,70,85,0.12);
+    transition: 0.35s ease;
 }
 
 .card-img-top {
@@ -185,16 +203,18 @@ h2 {
 }
 
 .card-body {
-    padding: 22px;
+    padding: 24px;
 }
 
 .card-title {
     font-family: 'Cormorant Garamond', serif;
-    color: #a66d7f;
+    font-size: 25px;
+    color: #986477;
 }
 
 .card-text {
     color: #59464b;
+    line-height: 1.8;
 }
 
 /* THREE DIFFERENT CARD COLOURS */
@@ -214,19 +234,20 @@ h2 {
 /* CARD HOVER */
 
 .card-one:hover {
-    background-color: #fceff2 !important;
+    background-color: #fff0f3 !important;
 }
 
 .card-two:hover {
-    background-color: #f8e9ed !important;
+    background-color: #fcecf0 !important;
 }
 
 .card-three:hover {
-    background-color: #fceef2 !important;
+    background-color: #fff0f3 !important;
 }
 
 .card:hover {
     transform: translateY(-7px);
+    box-shadow: 0 14px 30px rgba(120,70,85,0.17);
 }
 
 .card:hover .card-title {
@@ -241,8 +262,9 @@ h2 {
 
 footer {
     text-align: center;
-    padding: 20px;
-    color: #9b6575;
+    padding: 25px;
+    color: #956577;
+    font-size: 13px;
 }
 
 /* RESPONSIVE */
@@ -251,7 +273,7 @@ footer {
 
     .navbar {
         gap: 18px !important;
-        padding: 15px !important;
+        padding: 16px !important;
     }
 
     .navbar a {
@@ -263,11 +285,15 @@ footer {
     }
 
     .content-box {
-        padding: 22px;
+        padding: 24px;
     }
 
     .cards-container {
         padding: 15px;
+    }
+
+    .card-img-top {
+        height: 220px;
     }
 }
 
